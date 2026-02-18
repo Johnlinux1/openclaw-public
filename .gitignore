@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+logs/
+inbox/
+processing/
+processed/
+failed/
+
+mission_control/*.db
+mission_control/*.db-*
+
+credentials.json
+config.yaml
+
+.DS_Store

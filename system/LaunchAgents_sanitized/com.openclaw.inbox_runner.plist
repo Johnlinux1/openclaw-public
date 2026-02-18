@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key><string>com.openclaw.inbox_runner</string>
+    <key>WorkingDirectory</key><string>/Users/sky/Projects/openclaw</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+    </dict>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/Users/sky/Projects/openclaw/.venv/bin/python3</string>
+      <string>-u</string>
+      <string>/Users/sky/Projects/openclaw/launch_inbox_runner.py</string>
+    </array>
+
+    <key>RunAtLoad</key><true/>
+    <key>KeepAlive</key><true/>
+    <key>StandardOutPath</key><string>/Users/sky/Projects/openclaw/logs/inbox_runner.out.log</string>
+    <key>StandardErrorPath</key><string>/Users/sky/Projects/openclaw/logs/inbox_runner.err.log</string>
+  </dict>
+</plist>
